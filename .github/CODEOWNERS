@@ -1,2 +1,3 @@
-# Area owner and backup. GitHub requests both on every PR and skips the author.
-* @rouzwelt @findolor
+# Area owner first, then the rest of the engineering team. GitHub requests
+# all of them on every PR and skips the author.
+* @rouzwelt @agryaznov @ueco-jb @kaisbaccour @alastairong1 @JuaniRios
